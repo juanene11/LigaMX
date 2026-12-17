@@ -1,0 +1,305 @@
+{
+ "PlayerData": [
+  {
+   "ID": 30503,
+   "Forename": "Rodolfo",
+   "Surname": "Cota",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/30503.png"
+  },
+  {
+   "ID": 65860,
+   "Forename": "Miguel",
+   "Surname": "Borja",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/65860.png"
+  },
+  {
+   "ID": 76505,
+   "Forename": "Henry",
+   "Surname": "Mart\u00edn",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/76505.png"
+  },
+  {
+   "ID": 79740,
+   "Forename": "Victor",
+   "Surname": "D\u00e1vila",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/79740.png"
+  },
+  {
+   "ID": 79896,
+   "Forename": "Cristian",
+   "Surname": "Borja",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/79896.png"
+  },
+  {
+   "ID": 80118,
+   "Forename": "\u00c1lex",
+   "Surname": "Zendejas",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/80118.png"
+  },
+  {
+   "ID": 89227,
+   "Forename": "\u00c9rick",
+   "Surname": "S\u00e1nchez",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/89227.png"
+  },
+  {
+   "ID": 93385,
+   "Forename": "Alan",
+   "Surname": "Cervantes",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/93385.png"
+  },
+  {
+   "ID": 94854,
+   "Forename": "Luis",
+   "Surname": "Malag\u00f3n",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/94854.png"
+  },
+  {
+   "ID": 100253,
+   "Forename": "Brian",
+   "Surname": "Rodr\u00edguez",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/100253.png"
+  },
+  {
+   "ID": 100304,
+   "Forename": "Edwin",
+   "Surname": "Cerrillo",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/100304.png"
+  },
+  {
+   "ID": 102541,
+   "Forename": "Alexis",
+   "Surname": "Guti\u00e9rrez",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/102541.png"
+  },
+  {
+   "ID": 103958,
+   "Forename": "Santiago",
+   "Surname": "Ramos Mingo",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/103958.png"
+  },
+  {
+   "ID": 106925,
+   "Forename": "Isa\u00edas",
+   "Surname": "Violante",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/106925.png"
+  },
+  {
+   "ID": 107346,
+   "Forename": "Carlos",
+   "Surname": "\u00c1lvarez",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/107346.png"
+  },
+  {
+   "ID": 109020,
+   "Forename": "Kevin",
+   "Surname": "\u00c1lvarez",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/109020.png"
+  },
+  {
+   "ID": 109079,
+   "Forename": "Israel",
+   "Surname": "Reyes",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/109079.png"
+  },
+  {
+   "ID": 87006,
+   "Forename": "Raphael",
+   "Surname": "Veiga",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/87006.png"
+  },
+  {
+   "ID": 89338,
+   "Forename": "Santiago",
+   "Surname": "Bueno",
+   "ImageURL": "https://cdn.soccerwiki.org/images/player/89338.png"
+  }
+ ],
+ "ClubData": [
+  {
+   "ID": 439,
+   "Name": "Club Am\u00e9rica",
+   "ShortName": "AME",
+   "ImageURL": ""
+  },
+  {
+   "ID": 440,
+   "Name": "Atlante",
+   "ShortName": "ATE",
+   "ImageURL": ""
+  },
+  {
+   "ID": 441,
+   "Name": "Atlas",
+   "ShortName": "ATS",
+   "ImageURL": ""
+  },
+  {
+   "ID": 2720,
+   "Name": "Atl\u00e9tico San Luis",
+   "ShortName": "ASL",
+   "ImageURL": ""
+  },
+  {
+   "ID": 443,
+   "Name": "Cruz Azul",
+   "ShortName": "CAZ",
+   "ImageURL": ""
+  },
+  {
+   "ID": 444,
+   "Name": "Guadalajara",
+   "ShortName": "GDL",
+   "ImageURL": ""
+  },
+  {
+   "ID": 3877,
+   "Name": "FC Ju\u00e1rez",
+   "ShortName": "JUA",
+   "ImageURL": ""
+  },
+  {
+   "ID": 1421,
+   "Name": "Club Le\u00f3n",
+   "ShortName": "LEO",
+   "ImageURL": ""
+  },
+  {
+   "ID": 445,
+   "Name": "Monterrey",
+   "ShortName": "MTY",
+   "ImageURL": ""
+  },
+  {
+   "ID": 667,
+   "Name": "Necaxa",
+   "ShortName": "NEC",
+   "ImageURL": ""
+  },
+  {
+   "ID": 447,
+   "Name": "Pachuca",
+   "ShortName": "PAC",
+   "ImageURL": ""
+  },
+  {
+   "ID": 1180,
+   "Name": "Puebla",
+   "ShortName": "PUE",
+   "ImageURL": ""
+  },
+  {
+   "ID": 453,
+   "Name": "Pumas UNAM",
+   "ShortName": "PUM",
+   "ImageURL": ""
+  },
+  {
+   "ID": 904,
+   "Name": "Quer\u00e9taro",
+   "ShortName": "QRO",
+   "ImageURL": ""
+  },
+  {
+   "ID": 449,
+   "Name": "Santos Laguna",
+   "ShortName": "SAN",
+   "ImageURL": ""
+  },
+  {
+   "ID": 450,
+   "Name": "Tigres UANL",
+   "ShortName": "TIG",
+   "ImageURL": ""
+  },
+  {
+   "ID": 1563,
+   "Name": "Tijuana",
+   "ShortName": "TIJ",
+   "ImageURL": ""
+  },
+  {
+   "ID": 451,
+   "Name": "Toluca",
+   "ShortName": "TOL",
+   "ImageURL": ""
+  }
+ ],
+ "LeagueData": [
+  {
+   "ID": 62,
+   "Name": "Liga BBVA MX",
+   "ImageURL": ""
+  }
+ ],
+ "StadiumData": [
+  {
+   "ID": 1178,
+   "Name": "Estadio Banorte"
+  },
+  {
+   "ID": 432,
+   "Name": "Estadio Ciudad de los Deportes"
+  },
+  {
+   "ID": 430,
+   "Name": "Estadio Jalisco"
+  },
+  {
+   "ID": 436,
+   "Name": "Estadio Alfonso Lastras"
+  },
+  {
+   "ID": 1539,
+   "Name": "Estadio Le\u00f3n"
+  },
+  {
+   "ID": 1155,
+   "Name": "Estadio Cuauht\u00e9moc"
+  },
+  {
+   "ID": 1702,
+   "Name": "Estadio Caliente"
+  },
+  {
+   "ID": 439,
+   "Name": "Estadio Nemesio D\u00edez"
+  },
+  {
+   "ID": 1331,
+   "Name": "Estadio Ol\u00edmpico Benito Ju\u00e1rez"
+  },
+  {
+   "ID": 1781,
+   "Name": "Estadio Akron"
+  },
+  {
+   "ID": 4000,
+   "Name": "Estadio BBVA"
+  },
+  {
+   "ID": 639,
+   "Name": "Estadio Victoria"
+  },
+  {
+   "ID": 435,
+   "Name": "Estadio Hidalgo"
+  },
+  {
+   "ID": 875,
+   "Name": "Estadio Corregidora"
+  },
+  {
+   "ID": 2049,
+   "Name": "Estadio Corona"
+  },
+  {
+   "ID": 438,
+   "Name": "Estadio Universitario"
+  },
+  {
+   "ID": 442,
+   "Name": "Estadio Ol\u00edmpico Universitario"
+  }
+ ]
+}
